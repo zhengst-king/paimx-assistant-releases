@@ -1,15 +1,15 @@
 {
   "channel": "beta",
-  "latest": "0.7.4",
+  "latest": "0.7.5",
   "minimumSupported": "0.1.0",
   "minimumReason": "The first release of the PAIMX Assistant worker.",
   "downloads": {
-    "macos": "https://github.com/zhengst-king/paimx-assistant-releases/releases/download/v0.7.4/PAIMX-Assistant-0.7.4.dmg",
+    "macos": "https://github.com/zhengst-king/paimx-assistant-releases/releases/download/v0.7.5/PAIMX-Assistant-0.7.5.dmg",
     "linux": "https://github.com/zhengst-king/paimx-assistant-releases/releases/download/linux-0.5.0/paimx-assistant-0.5.0-linux-x64.tar.gz",
     "windows": "https://github.com/zhengst-king/paimx-assistant-releases/releases/download/windows-0.5.0/paimx-assistant-0.5.0-windows-x64.zip"
   },
   "sha256": {
-    "macos": "f04eebf56f98f82cf508d3852f1ef4396ad8343e3a64793d4673535d89b9f46e",
+    "macos": "30b42695045a0dc129a90950658816d3b2ae04ea1a17c73a498af61855f7ee3f",
     "linux": "5db6b066442cb730c28d34340289cb69ae361d454df62bdf7c595cae612fcae0",
     "windows": "729473f2a2415f964b667e81df022508631951a39b56249a1920eaa600f59893"
   }
